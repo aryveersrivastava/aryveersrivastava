@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 184" width="276" height="184">
+  <defs>
+    <clipPath id="clip"><rect x="2" y="2" width="272" height="180" rx="16"/></clipPath>
+    <linearGradient id="gloss" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    
+    .card, .ring { transform-box: fill-box; transform-origin: center; }
+    @keyframes tileIn {
+      0% { opacity: 0; transform: translateY(22px) rotate(-2deg); }
+      70% { opacity: 1; transform: translateY(-4px) rotate(0.6deg); }
+      100% { opacity: 1; transform: translateY(0) rotate(0deg); }
+    }
+    @keyframes ring { 0% { transform: scale(1); opacity: 0.75; } 100% { transform: scale(5.5); opacity: 0; } }
+    @keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+    @keyframes shine { 0% { transform: translateX(-260px) skewX(-20deg); } 35%, 100% { transform: translateX(360px) skewX(-20deg); } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .num-step { display: none !important; }
+      .num-final { visibility: visible !important; }
+    }
+    
+  </style>
+  <g class="card" style="opacity:0;animation:tileIn 0.65s cubic-bezier(.22,1.25,.36,1) forwards 2.45s;">
+    <rect x="2" y="2" width="272" height="180" rx="16" fill="#0B1120" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.4"/>
+    <g clip-path="url(#clip)">
+      <circle cx="244" cy="34" r="6" fill="none" stroke="#F59E0B" stroke-width="1.5" class="ring" style="animation:ring 3.2s ease-out infinite 3.25s;"/>
+      <circle cx="244" cy="34" r="4" fill="#F59E0B"/>
+      <rect x="0" y="0" width="90" height="184" fill="url(#gloss)" style="animation:shine 4.8s ease-in-out infinite 3.85s;"/>
+    </g>
+    <text x="24" y="36" fill="#F59E0B" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">EVALS &amp; PROMPTS</text>
+    <text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">8<set attributeName="visibility" to="visible" begin="2.70s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">16<set attributeName="visibility" to="visible" begin="2.75s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">24<set attributeName="visibility" to="visible" begin="2.79s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">32<set attributeName="visibility" to="visible" begin="2.83s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">40<set attributeName="visibility" to="visible" begin="2.88s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">48<set attributeName="visibility" to="visible" begin="2.93s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">56<set attributeName="visibility" to="visible" begin="2.97s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">64<set attributeName="visibility" to="visible" begin="3.02s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">72<set attributeName="visibility" to="visible" begin="3.06s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">80<set attributeName="visibility" to="visible" begin="3.10s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">88<set attributeName="visibility" to="visible" begin="3.15s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">96<set attributeName="visibility" to="visible" begin="3.20s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">104<set attributeName="visibility" to="visible" begin="3.24s" dur="0.045s"/></text><text class="num-step" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">112<set attributeName="visibility" to="visible" begin="3.29s" dur="0.045s"/></text><text class="num-final" x="24" y="102" fill="#F59E0B" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="700" visibility="hidden">120<set attributeName="visibility" to="visible" begin="3.33s" fill="freeze"/></text>
+    <text x="24" y="136" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="600">Prompt Systems</text>
+    <text x="24" y="158" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Rubrics, harnesses &amp; red-teaming</text>
+    <text x="240" y="158" fill="#F59E0B" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" style="animation:nudge 2.4s ease-in-out infinite 3.45s;">→</text>
+  </g>
+</svg>
