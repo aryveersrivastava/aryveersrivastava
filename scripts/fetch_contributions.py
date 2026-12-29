@@ -79,7 +79,6 @@ def main():
         else:
             running = 0
 
-    # Current streak (ignores today if 0 so streak doesn't reset mid-day)
     current_streak = 0
     idx = len(days) - 1
     if idx >= 0 and days[idx]["contributionCount"] == 0:
