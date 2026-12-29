@@ -8,16 +8,64 @@ STATIC = os.getenv("STATIC", "0") == "1"
 CARDS_DIR = Path("cards")
 FONTS_DIR = Path("fonts")
 
-# --- COLOR PALETTE (Dark Obsidian + Cyan / Teal / Gold) ---
+# --- COLOR PALETTE (Dark Obsidian + Silver-White Portrait + Cyan / Teal / Gold) ---
 BG = "#0B1120"
 PANEL = "#071A3D"
 BORDER = "#1E293B"
 TEXT = "#F8FAFC"
 MUTED = "#94A3B8"
+SILVER = "#E2E8F0"
 CYAN = "#00E5FF"
 TEAL = "#00D4AA"
 GOLD = "#F59E0B"
 LEVEL_COLORS = ["#111C33", "#0E4D64", "#088395", "#00B8D9", "#00E5FF"]
+
+PORTRAIT_LINES = [
+    "                                ...",
+    "                            ::,,.,.,,,,",
+    "                         ,.:,,:,,,:::,,..,.",
+    "                       :,,;:::,,::,;:,,....,,",
+    "                      ,.::,:,.....,:,,......,,,.",
+    "                      ;:;:,......,,.....:;;::,,,,",
+    "                     :::::,,,....,:,.,:.,:;:,,,,,.",
+    "                  ;,,:::,:::,:::,:+:,,,:.::,,,,.,:,",
+    "                  =,,:,,,:;+=*#*##+++:,;,,,,.....,,",
+    "                  :,,,,,:*#%%%@@@@****+;,,,,......,,",
+    "                  .,,.,:*#%%@@@@@@*#*#*+;,,.......,,",
+    "                 ,,,..,*#%%@@@@@@@*##**+=;,.......,,.",
+    "                 :,,..:*#%%@@@@@@@%*##*+*+:,........,",
+    "                  :...+*#%@@@@@@@@%**#*+*==:.......,,",
+    "                  ,...=*==**#%%#**+;;;;;+==+,........",
+    "                  ,,.,,::,:;+*#=;;:,,;++::+=+,.....,",
+    "                   :,;=+::;;+#@#=;;;;:+;;+;++:....,",
+    "                     ;;;+*#*#%%##**#***+;;=++;,..,",
+    "                     *==*###%@%###%%%%####**=+,,.,",
+    "                     ##%%%%#@@%%##%@@@@@%%#*==,,++",
+    "                     %%%@@#+**++#=@@@@@@@%#*==:=+;+",
+    "                     #%%%@#+=+==+=%@@@@@%##*=+:;=#*",
+    "                     ##%%%*+*#*=*%%%%%%%###==;;=+*#",
+    "                     ####==*###***=*%%%%##*=+;;=**=",
+    "                     ***;+;+=+=++++++####*=+;:+=**",
+    "                     +===+*#%%%#**===*#*==++;:+##",
+    "                      +=**+;::;;+**#***==+=;;;",
+    "                      ++==***####****====+;;:+",
+    "                       ++***###%%###====+:::;",
+    "                        :+++=++++==++;;;:,:;+",
+    "                         ,::,,,,,:,,,,,,,:;++",
+    "                         +,,..,,......,,:;+++",
+    "                         =+:,,....,,:::;;++++",
+    "                        *==+;:,,:::;;;;++++++",
+    "                        ***=+;;;;+++;++++==++",
+    "                      +=****=+++;;++++++====++,.",
+    "                  ,,,+*=*****===+++++++=====++++,",
+    "               ,,,,,,*#=****#*==***=========++===,,,",
+    "            ,,,,,,,,,*#*****#**=====++=========*=,,,,,,",
+    "        ,,,,,,,,,,,,,=%*###****==++++=========**;,,,,,,,,,",
+    "     :,,,,,,,,,,,,,,,;%####**#**=========*****#=,,,,,,,,,,,,,",
+    " ,,,,,,,,,,,,,,,,,,,,,*%%%%%###**====**=*#####*,,,,,,,,,,,,,,,::",
+    " ,,,,,,,,,,,,,,,,,,,,,,#%%%%%%%%########%%%%#*,,,,,,,,,,,,,,,,,,",
+    " ,,,,,,,,,,,,,,,,,,,,,,:#%@%%@%%%%%%%%%%%%%%+,,,,,,,,,,,,,,,,,,,",
+]
 
 
 def load_font_css() -> str:
@@ -70,35 +118,33 @@ def reduced_motion_css() -> str:
 
 
 def render_hero(data: dict) -> str:
-    lines = [
-        "> stack: python · rust · langgraph · n8n",
-        "> infra: docker · postgres · aws · e2b",
-        "> focus: agentic workflows & llm evals",
-        "> site:  god-of-automation.vercel.app",
-        f"> commits_365d: {data['total']} | active: {data['active_days']}d",
-        f"> streak: {data['current_streak']}d current · {data['longest_streak']}d max",
-    ]
-
-    term_svg = []
-    for i, text in enumerate(lines):
-        y = 66 + i * 22
-        style = "" if STATIC else f"opacity:0;animation:termIn 0.25s ease forwards {0.35 + i * 0.08:.2f}s;"
-        term_svg.append(
-            f'<text x="536" y="{y}" fill="{CYAN if i >= 4 else "#CBD5E1"}" font-family="{MONO_STACK}" '
-            f'font-size="11.5" style="{style}">{escape(text)}</text>'
+    ascii_rows = []
+    for i, line in enumerate(PORTRAIT_LINES):
+        y = 19.0 + i * 4.65
+        style = "" if STATIC else f"opacity:0;animation:rowIn 0.14s ease forwards {0.12 + i * 0.018:.3f}s;"
+        ascii_rows.append(
+            f'<text x="618" y="{y:.1f}" fill="url(#silverTone)" font-family="{MONO_STACK}" '
+            f'font-size="5.2" xml:space="preserve" style="{style}">{escape(line)}</text>'
         )
 
     rise1 = "" if STATIC else "opacity:0;animation:rise 0.55s cubic-bezier(.22,1,.36,1) forwards 0.05s;"
     rise2 = "" if STATIC else "opacity:0;animation:rise 0.55s cubic-bezier(.22,1,.36,1) forwards 0.18s;"
     rise3 = "" if STATIC else "opacity:0;animation:rise 0.55s cubic-bezier(.22,1,.36,1) forwards 0.30s;"
+    rise4 = "" if STATIC else "opacity:0;animation:rise 0.55s cubic-bezier(.22,1,.36,1) forwards 0.42s;"
     pulse = "" if STATIC else "animation:pulse 2.2s ease-in-out infinite;"
     shine_anim = "" if STATIC else (
         '<animateTransform attributeName="gradientTransform" type="translate" '
         'from="-1 0" to="2 0" dur="3.6s" repeatCount="indefinite"/>'
     )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220">
+    stats_line = (
+        f"{data['total']} commits · {data['active_days']} active days · "
+        f"{data['current_streak']}d streak · god-of-automation.vercel.app"
+    )
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 228" width="860" height="228">
   <defs>
+    <clipPath id="heroClip"><rect x="1" y="1" width="858" height="226" rx="16"/></clipPath>
     <linearGradient id="nameShine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="{CYAN}"/>
       <stop offset="45%" stop-color="{CYAN}"/>
@@ -107,34 +153,44 @@ def render_hero(data: dict) -> str:
       <stop offset="100%" stop-color="{TEAL}"/>
       {shine_anim}
     </linearGradient>
+    <linearGradient id="silverTone" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="225">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <radialGradient id="portraitGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="{BG}" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{CYAN}" stop-opacity="0.45"/>
       <stop offset="50%" stop-color="{BORDER}" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="{TEAL}" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="{SILVER}" stop-opacity="0.45"/>
     </linearGradient>
   </defs>
   <style>
     {FONT_CSS}
     .pulse {{ transform-box: fill-box; transform-origin: center; }}
     @keyframes rise {{ from {{ opacity: 0; transform: translateY(14px); }} to {{ opacity: 1; transform: translateY(0); }} }}
-    @keyframes termIn {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
+    @keyframes rowIn {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
     @keyframes pulse {{ 0%, 100% {{ opacity: 1; transform: scale(1); }} 50% {{ opacity: 0.35; transform: scale(1.45); }} }}
     {reduced_motion_css()}
   </style>
-  <rect x="1" y="1" width="858" height="218" rx="16" fill="{BG}" stroke="url(#borderGlow)" stroke-width="1.5"/>
-  <rect x="518" y="24" width="318" height="172" rx="10" fill="{PANEL}" stroke="{BORDER}" stroke-width="1"/>
-  <circle cx="536" cy="40" r="3.5" fill="#EF4444"/>
-  <circle cx="549" cy="40" r="3.5" fill="{GOLD}"/>
-  <circle cx="562" cy="40" r="3.5" fill="{TEAL}"/>
+  <rect x="1" y="1" width="858" height="226" rx="16" fill="{BG}" stroke="url(#borderGlow)" stroke-width="1.5"/>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="572" y="0" width="288" height="228" fill="url(#portraitGlow)"/>
+    <line x1="584" y1="22" x2="584" y2="206" stroke="{BORDER}" stroke-width="1" stroke-dasharray="3 4"/>
+    {"".join(ascii_rows)}
+  </g>
 
   <circle cx="42" cy="38" r="4" fill="{TEAL}" class="pulse" style="{pulse}"/>
   <text x="54" y="42" fill="{TEAL}" font-family="{MONO_STACK}" font-size="11" letter-spacing="1.2">FOUNDER @ GOD OF AUTOMATION · LUCKNOW, IN</text>
 
   <text x="36" y="102" fill="{TEXT}" font-family="{DISPLAY_STACK}" font-size="46" font-weight="700" letter-spacing="-1" style="{rise1}">Aryveer</text>
   <text x="36" y="150" fill="url(#nameShine)" font-family="{DISPLAY_STACK}" font-size="46" font-weight="700" letter-spacing="-1" style="{rise2}">Srivastav</text>
-  <text x="36" y="186" fill="{MUTED}" font-family="{DISPLAY_STACK}" font-size="14" style="{rise3}">AI Systems Architect · Multi-Agent Pipelines · LLM Evaluations</text>
-
-  {"".join(term_svg)}
+  <text x="36" y="182" fill="{MUTED}" font-family="{DISPLAY_STACK}" font-size="14" style="{rise3}">AI Systems Architect · Multi-Agent Pipelines · LLM Evaluations</text>
+  <text x="36" y="206" fill="{SILVER}" font-family="{MONO_STACK}" font-size="11" opacity="0.85" style="{rise4}">{escape(stats_line)}</text>
 </svg>"""
 
 
