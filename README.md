@@ -1,16 +1,27 @@
-## Hi there 👋
+<p align="center">
+  <img src="./cards/hero.svg" width="100%" alt="Aryveer Srivastav" />
+</p>
 
-<!--
-**aryveersrivastava/aryveersrivastava** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./cards/graph.svg" width="100%" alt="GitHub Contribution Graph" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="./cards/activity.svg" width="100%" alt="Monthly Activity and Streaks" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/aryveersrivastava?tab=repositories"><img src="./cards/tile_systems.svg" width="32.5%" alt="Systems and Pipelines" /></a>
+  <a href="https://god-of-automation.vercel.app"><img src="./cards/tile_agency.svg" width="32.5%" alt="God Of Automation" /></a>
+  <a href="https://www.linkedin.com/in/aryveer-srivastav"><img src="./cards/tile_evals.svg" width="32.5%" alt="Evals and Prompts" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/aryveersrivastava"><img src="./cards/repo_intropro.svg" width="49%" alt="IntroproAI" /></a>
+  <a href="https://god-of-automation.vercel.app"><img src="./cards/repo_hospital.svg" width="49%" alt="Autonomous Hospital OS" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/aryveersrivastava"><img src="./cards/repo_setu.svg" width="49%" alt="Project Setu" /></a>
+  <a href="https://github.com/aryveersrivastava"><img src="./cards/repo_prompts.svg" width="49%" alt="Enterprise AI Prompt Bundle" /></a>
+</p>
