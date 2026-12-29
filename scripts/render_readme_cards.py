@@ -20,6 +20,7 @@ TEAL = "#00D4AA"
 GOLD = "#F59E0B"
 LEVEL_COLORS = ["#111C33", "#0E4D64", "#088395", "#00B8D9", "#00E5FF"]
 
+# --- 44-ROW SILVER-WHITE ASCII PORTRAIT ---
 PORTRAIT_LINES = [
     "                                ...",
     "                            ::,,.,.,,,,",
@@ -86,7 +87,7 @@ def load_font_css() -> str:
 
 FONT_CSS = load_font_css()
 DISPLAY_STACK = "'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif"
-MONO_STACK = "'MonoFont', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+MONO_STACK = "'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace"
 
 
 def load_data() -> dict:
@@ -123,7 +124,7 @@ def render_hero(data: dict) -> str:
         y = 19.0 + i * 4.65
         style = "" if STATIC else f"opacity:0;animation:rowIn 0.14s ease forwards {0.12 + i * 0.018:.3f}s;"
         ascii_rows.append(
-            f'<text x="618" y="{y:.1f}" fill="url(#silverTone)" font-family="{MONO_STACK}" '
+            f'<text class="ascii" x="618" y="{y:.1f}" fill="url(#silverTone)" font-family="{MONO_STACK}" '
             f'font-size="5.2" xml:space="preserve" style="{style}">{escape(line)}</text>'
         )
 
@@ -170,6 +171,7 @@ def render_hero(data: dict) -> str:
   </defs>
   <style>
     {FONT_CSS}
+    .ascii {{ white-space: pre; }}
     .pulse {{ transform-box: fill-box; transform-origin: center; }}
     @keyframes rise {{ from {{ opacity: 0; transform: translateY(14px); }} to {{ opacity: 1; transform: translateY(0); }} }}
     @keyframes rowIn {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
