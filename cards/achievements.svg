@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 304" width="860" height="304">
+  <style>
+    
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .num-step { display: none !important; }
+      .num-final { visibility: visible !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="858" height="302" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="32" y="32" fill="#94A3B8" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.4">GLOBAL SUMMITS &amp; FELLOWSHIPS</text>
+  <text x="456" y="32" fill="#94A3B8" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.4">EDUCATION &amp; CREDENTIALS</text>
+  <line x1="32" y1="44" x2="828" y2="44" stroke="#1E293B" stroke-width="0.9"/>
+  <line x1="436" y1="54" x2="436" y2="286" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <g style="opacity:0;animation:fadeUp 0.4s ease forwards 3.55s;">  <circle cx="38" cy="62" r="3.2" fill="#00E5FF"/>  <text x="50" y="66" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700">Neoteric Summit USA</text>  <text x="50" y="81" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Hofstra University, New York · Selected Delegate (2026)</text></g><g style="opacity:0;animation:fadeUp 0.4s ease forwards 3.61s;">  <circle cx="38" cy="100" r="3.2" fill="#00D4AA"/>  <text x="50" y="104" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700">Aspire Leaders Program</text>  <text x="50" y="119" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Cohort 4 Global Fellow · Aspire Institute</text></g><g style="opacity:0;animation:fadeUp 0.4s ease forwards 3.67s;">  <circle cx="38" cy="138" r="3.2" fill="#F59E0B"/>  <text x="50" y="142" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700">McKinsey &amp; Co. Forward Program</text>  <text x="50" y="157" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Executive Problem-Solving &amp; Digital Leadership</text></g><g style="opacity:0;animation:fadeUp 0.4s ease forwards 3.73s;">  <circle cx="38" cy="176" r="3.2" fill="#00E5FF"/>  <text x="50" y="180" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700">GITEX AI Asia</text>  <text x="50" y="195" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Global Enterprise AI &amp; Emerging Tech Ecosystem</text></g><g style="opacity:0;animation:fadeUp 0.4s ease forwards 3.79s;">  <circle cx="38" cy="214" r="3.2" fill="#E2E8F0"/>  <text x="50" y="218" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700">Istanbul International MUN (IMUN)</text>  <text x="50" y="233" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">Multilateral Policy &amp; Human Rights Drafting</text></g><g style="opacity:0;animation:fadeUp 0.4s ease forwards 3.85s;">  <circle cx="38" cy="252" r="3.2" fill="#00D4AA"/>  <text x="50" y="256" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700">Int&#x27;l Innovative Future Summit</text>  <text x="50" y="271" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">National Leadership, Innovation &amp; Awards Convening</text></g>
+
+  <g style="opacity:0;animation:fadeUp 0.5s ease forwards 3.70s;">
+    <rect x="456" y="56" width="372" height="72" rx="10" fill="#0F172A" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="470" y="76" fill="#00E5FF" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="9.5" letter-spacing="1.0">ACADEMICS</text>
+    <text x="470" y="95" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700">B.Tech in Computer Science &amp; Engineering</text>
+    <text x="470" y="112" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11">BBDNIIT, Lucknow · Prior CS: UoPeople &amp; Lucknow Univ.</text>
+
+    <rect x="456" y="138" width="372" height="52" rx="10" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="470" y="158" fill="#F59E0B" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="9.5" letter-spacing="1.0">CERTIFICATION · 100% SCORE (50/50)</text>
+    <text x="470" y="177" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700">NISM / SEBI Investor Awareness Test (Jan 2026)</text>
+
+    <text x="456" y="206" fill="#00D4AA" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="9.5" letter-spacing="1.0">INDUSTRY JOB SIMULATIONS</text>
+    <text x="470" y="222" fill="#CBD5E1" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="10">▸ AWS APAC Solutions Architecture (Forage)</text><text x="470" y="240" fill="#CBD5E1" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="10">▸ JPMorgan Chase Software Engineering (Forage)</text><text x="470" y="258" fill="#CBD5E1" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="10">▸ Tata GenAI-Powered Data Analytics (Forage)</text><text x="470" y="276" fill="#CBD5E1" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="10">▸ Deloitte Australia Cyber Security &amp; Data Analytics (Forage)</text>
+  </g>
+</svg>

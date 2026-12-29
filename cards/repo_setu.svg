@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 114" width="424" height="114">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 148" width="424" height="148">
   <style>
     
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes diag { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(3px, -3px); } }
     
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; opacity: 1 !important; transform: none !important; }
@@ -10,12 +11,18 @@
     }
     
   </style>
-  <g style="opacity:0;animation:fadeUp 0.5s ease forwards 2.85s;">
-    <rect x="1" y="1" width="422" height="112" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
-    <rect x="1" y="18" width="3.5" height="78" rx="2" fill="#F59E0B"/>
-    <text x="22" y="34" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700">Project Setu</text>
-    <text x="402" y="34" text-anchor="end" fill="#F59E0B" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="13">↗</text>
-    <text x="22" y="60" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Voice-first multimodal civic grievance routing in local dialects</text>
-    <text x="22" y="92" fill="#F59E0B" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="11">Multimodal AI · Voice · Routing Pipelines</text>
+  <g style="opacity:0;animation:fadeUp 0.5s cubic-bezier(.22,1,.36,1) forwards 2.96s;">
+    <rect x="1" y="1" width="422" height="146" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="1" y="20" width="3.5" height="108" rx="2" fill="#F59E0B"/>
+    <rect x="22" y="16" width="152" height="19" rx="5" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="31" y="29" fill="#F59E0B" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="9.5" letter-spacing="0.8">CIVIC-TECH · VOICE AI</text>
+    <text x="402" y="30" text-anchor="end" fill="#F59E0B" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="14" style="animation:diag 2.6s ease-in-out infinite 3.76s;">↗</text>
+
+    <text x="22" y="58" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700">Project Setu — Civic Grievance AI</text>
+    <text x="22" y="80" fill="#CBD5E1" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">Voice-first civic grievance platform capturing citizen reports in</text>
+    <text x="22" y="97" fill="#94A3B8" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12">regional languages &amp; auto-routing structured cases to officials.</text>
+
+    <line x1="22" y1="112" x2="402" y2="112" stroke="#1E293B" stroke-width="1"/>
+    <text x="22" y="131" fill="#F59E0B" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="10.5">Multimodal AI · Voice Processing · Routing</text>
   </g>
 </svg>

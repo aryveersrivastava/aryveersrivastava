@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 58" width="206" height="58">
+  <defs>
+    <clipPath id="bclip"><rect x="1" y="1" width="204" height="56" rx="12"/></clipPath>
+    <linearGradient id="bgloss" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes shine { 0% { transform: translateX(-180px) skewX(-20deg); } 35%, 100% { transform: translateX(260px) skewX(-20deg); } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .num-step { display: none !important; }
+      .num-final { visibility: visible !important; }
+    }
+    
+  </style>
+  <g style="opacity:0;animation:fadeUp 0.45s ease forwards 4.09s;">
+    <rect x="1" y="1" width="204" height="56" rx="12" fill="#0B1120" stroke="#E2E8F0" stroke-opacity="0.5" stroke-width="1.2"/>
+    <g clip-path="url(#bclip)">
+      <rect x="0" y="0" width="64" height="58" fill="url(#bgloss)" style="animation:shine 5.5s ease-in-out infinite 5.29s;"/>
+    </g>
+    <text x="16" y="25" fill="#F8FAFC" font-family="'DisplayFont', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700">All Repositories</text>
+    <text x="16" y="43" fill="#94A3B8" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="9.5">github.com/aryveersrivastava</text>
+    <text x="190" y="34" text-anchor="end" fill="#E2E8F0" font-family="'MonoFont', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Courier New', monospace" font-size="14">↗</text>
+  </g>
+</svg>
