@@ -24,7 +24,7 @@ jobs:
           GH_USERNAME: aryveersrivastava
         run: python scripts/fetch_contributions.py
 
-      - name: Render animated SVG cards
+      - name: Render all animated SVG cards
         run: python scripts/render_readme_cards.py
 
       - name: Commit updated cards
